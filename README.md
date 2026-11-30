@@ -9,7 +9,7 @@
 ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white)
 ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat&logo=numpy&logoColor=white)
 ![PowerBI](https://img.shields.io/badge/power_bi-F2C811?style=flat&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/ms_excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
+![Excel](https://img.shields.io/badge/ms_excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 
 
 # 📊 GitHub Stats:
