@@ -1,6 +1,9 @@
 <h1>Hi there, I'm Shreyas 👋</h1>
 <h3>Aspiring Data Analyst | SQL • Python • Power BI • Excel</h3>
-<p>Turning raw datasets into clear, actionable business insights through end-to-end analytics and clean visual storytelling</p>
+<p>Turning raw datasets into clear, actionable business insights through end-to-end analytics and clean visual storytelling.
+As a recent graduate, I have applied my analytical and quantitative skills across several hands on projects ranging from exploratory data analysis (EDA) and customer segmentation to building dynamic KPI tracking dashboards.
+
+Open to entry-level Data Analyst role. Feel free to connect or reach out.</p>
   
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/shreyxs004) 
