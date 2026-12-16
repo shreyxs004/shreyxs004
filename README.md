@@ -1,7 +1,6 @@
-<div align="center">
-  <h1>Hi there, I'm Shreyas 👋</h1>
-  <h3>Aspiring Data Analyst | SQL • Python • Power BI • Excel</h3>
-  <p>Turning raw datasets into clear, actionable business insights through end-to-end analytics and clean visual storytelling.</p>
+<h1>Hi there, I'm Shreyas 👋</h1>
+<h3>Aspiring Data Analyst | SQL • Python • Power BI • Excel</h3>
+<p>Turning raw datasets into clear, actionable business insights through end-to-end analytics and clean visual storytelling</p>
   
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/shreyxs004) 
