@@ -12,5 +12,3 @@
 <img src="https://img.shields.io/badge/ms_excel-217346?style=flat&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIj48cmVjdCB4PSIzIiB5PSIzIiB3aWR0aD0iMTgiIGhlaWdodD0iMTgiIHJ4PSIyIi8%2BPGxpbmUgeDE9IjMiIHkxPSI5IiB4Mj0iMjEiIHkyPSI5Ii8%2BPGxpbmUgeDE9IjMiIHkxPSIxNSIgeDI9IjIxIiB5Mj0iMTUiLz48bGluZSB4MT0iOSIgeTE9IjkiIHgyPSI5IiB5Mj0iMjEiLz48L3N2Zz4%3D" alt="ms excel" />
 
 
----
-[![](https://komarev.com/ghpvc/?username=shreyxs004&icon=0&color=0)](https://visitcount.itsvg.in)
