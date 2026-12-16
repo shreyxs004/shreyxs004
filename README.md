@@ -6,6 +6,9 @@ As a recent graduate, I have applied my analytical and quantitative skills acros
 Open to entry-level Data Analyst role. Feel free to connect or reach out.</p>
   
 ## 🌐 Socials:
+<a href="mailto:YOUR.EMAIL@example.com">
+      <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/shreyxs004) 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/shreyxs004) 
 
